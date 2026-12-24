@@ -66,7 +66,7 @@
 
 **1. Clone and install**
 ```bash
-git clone https://github.com/vikas-bhat-d/vtu-course-automation.git
+git clone https://github.com/Krishna-arjuna/vtu-autoboy
 cd vtu-course-automation
 npm install
 ```
